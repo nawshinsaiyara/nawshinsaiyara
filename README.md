@@ -26,3 +26,4 @@
 ![OOP](https://img.shields.io/badge/OOP-2E3F5C)
 ![OS](https://img.shields.io/badge/Operating%20Systems-2E3F5C)
 ![Networks](https://img.shields.io/badge/Computer%20Networks-2E3F5C)
+![Computer Graphics](https://img.shields.io/badge/Computer%20Graphics-2E3F5C)
